@@ -1,6 +1,9 @@
 # Rust-Cargo.toml-template
 A `Cargo.toml` starter template for Rust projects.
 
+## Feature
+- **Standard Package Metadata:** Pre-configured `[package]` fields (edition, and version).
+
 ## Quick Start
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
