@@ -1,1 +1,1 @@
-# Rust-Cargo.toml
+# Rust Cargo.toml template
