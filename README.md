@@ -5,16 +5,16 @@ A `Cargo.toml` starter template for Rust projects.
 - **Standard Package Metadata:** Pre-configured `[package]` fields (edition, and version).
 
 ## Quick Start
+
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
-   curl -o Cargo toml https://githubusercontent.com
+   curl -o Cargo.toml https://githubusercontent.com
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
-2. **Customize the metadata:**
-   Open `Cargo.toml` and update `name`, `version`, and `edition` to match your crate.
+2. **Customize the metadata:** Open `Cargo.toml` and update `name`, `version`, and `edition` to match your crate.
 
-3. **Verify your Cargo:**
+3. **Verify your manifest:**
    ```bash
    cargo check
    ```
