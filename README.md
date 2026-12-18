@@ -1,0 +1,20 @@
+# Rust-Cargo.toml-template
+A `Cargo.toml` starter template for Rust projects.
+
+## Quick Start
+1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
+   ```bash
+   curl -o Cargo toml https://githubusercontent.com
+   ```
+   *(Or click **Use this template** on GitHub to create a new repository.)*
+
+2. **Customize the metadata:**
+   Open `Cargo.toml` and update `name`, `version`, and `edition` to match your crate.
+
+3. **Verify your Cargo:**
+   ```bash
+   cargo check
+   ```
+
+## License
+This template is dedicated to the public domain under **The Unlicense**. See the LICENSE file for details.
