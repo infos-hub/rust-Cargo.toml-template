@@ -9,6 +9,7 @@ A `Cargo.toml` starter template for Rust projects.
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
    curl -o Cargo.toml https://githubusercontent.com
+
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
