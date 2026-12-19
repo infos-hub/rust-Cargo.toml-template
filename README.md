@@ -7,13 +7,13 @@ A `Cargo.toml` starter template for Rust projects.
 ## Quick Start for Windows
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
-   curl -o Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/template/Cargo.toml
+   curl -o Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/Cargo.toml
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
 2. **Customize the metadata:** Open `Cargo.toml` and update `name` to match your crate.
 
-3. **Verify your manifest:**
+3. **Verify your Cargo:**
    ```bash
    cargo check
    ```
@@ -21,13 +21,13 @@ A `Cargo.toml` starter template for Rust projects.
    ## Quick Start Linux
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project using `wget`:
    ```bash
-   wget -qO Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/template/Cargo.toml
+   wget -qO Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/Cargo.toml
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
 2. **Customize the metadata:** Open `Cargo.toml` in your preferred terminal editor and update `name` to match your crate.
 
-3. **Verify your manifest:**
+3. **Verify your Cargo:**
    ```bash
    cargo check
    ```
