@@ -6,7 +6,7 @@
 
 ## Quick Start
 1. **Download or copy & paste:** `Cargo.toml` file into the project root.
-2. **Customize:** Open `Cargo.toml` and update `name` to match the name of your project.
+2. **Customize:** Open `Cargo.toml` and update `name` and `license` to match your project.
 
 ## Resources
 - [The Rust Programming Language: Hello, Cargo!](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html) Guide to Cargo structure and configuration.
