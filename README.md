@@ -5,8 +5,8 @@
 - **Standard Package:** Pre-built `[package]`(including `name`, `version`, and `edition`).
 
 ## Quick Start
-1. **Download or copy & paste** `Cargo.toml` into the project root.
-2. **Customize:** Open `Cargo.toml` and update `name` to match your project.
+1. **Download or copy & paste** `Cargo.toml` file into the project root.
+2. **Customize:** Open `Cargo.toml` and update `name` to match the project.
 
 ## License
 This template is dedicated to the public domain under **The Unlicense**. See the `LICENSE` file for details.
