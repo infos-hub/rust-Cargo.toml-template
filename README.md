@@ -1,4 +1,4 @@
-# Rust-Cargo.toml-template
+# rust-Cargo.toml-template
 `Cargo.toml` starter template for Rust projects.
 
 ## Features
