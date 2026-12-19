@@ -2,7 +2,7 @@
 `Cargo.toml` starter template for Rust projects.
 
 ## Features
-- **Standard Package:** Pre-built `[package]` (`name`, `version`, and `edition`).
+- **Standard Package:** Pre-built `[package]` (`name`, `version`,`edition`, and `license = "MIT"`).
 
 ## Quick Start
 1. **Download or copy & paste:** `Cargo.toml` file into the project root.
