@@ -8,7 +8,6 @@ A `Cargo.toml` starter template for Rust projects.
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
    curl -L -o Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/raw/main/Cargo.toml
-
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
@@ -16,10 +15,10 @@ A `Cargo.toml` starter template for Rust projects.
 
 3. **Verify your Cargo:**
    ```bash
-   cargo check
+   type Cargo.toml
    ```
 
-   ## Quick Start Linux
+   ## Quick Start for Linux
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project using `wget`:
    ```bash
    wget -qO Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/raw/main/Cargo.toml
@@ -30,7 +29,7 @@ A `Cargo.toml` starter template for Rust projects.
 
 3. **Verify your Cargo:**
    ```bash
-   cargo check
+   cat Cargo.toml
    ```
 
 ## License
