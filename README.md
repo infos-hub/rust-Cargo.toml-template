@@ -9,7 +9,7 @@
 2. **Customize:** Open `Cargo.toml` and update `name` to match the name of your project.
 
 ## Resources
-- [The Rust Programming Language: Hello, Cargo!](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html) Official Rust guide to Cargo structure and configuration.
+- [The Rust Programming Language: Hello, Cargo!](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html) Guide to Cargo structure and configuration.
 
 ## License
 This template is dedicated to the public domain under **The Unlicense**. See the `LICENSE` file for details.
