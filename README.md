@@ -7,7 +7,7 @@ A `Cargo.toml` starter template for Rust projects.
 ## Quick Start for Windows
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project:
    ```bash
-   curl -o Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/Cargo.toml
+   curl -o Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/raw/main/Cargo.toml
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
@@ -21,7 +21,7 @@ A `Cargo.toml` starter template for Rust projects.
    ## Quick Start Linux
 1. **Download or copy** the `Cargo.toml` template into the root of your Rust project using `wget`:
    ```bash
-   wget -qO Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/blob/main/Cargo.toml
+   wget -qO Cargo.toml https://github.com/infos-hub/Rust-Cargo.toml-template/raw/main/Cargo.toml
    ```
    *(Or click **Use this template** on GitHub to create a new repository.)*
 
