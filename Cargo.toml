@@ -1,5 +1,5 @@
 [package]
 name = "unamed"
 version = "0.1.0"
-license = "unselected"
+license = "MIT"
 edition = "2024"
